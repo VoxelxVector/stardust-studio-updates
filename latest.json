@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "Slow the show down to 0.25 speed, louder breaks, and quick sounds in a panel of their own. Drag effects, lighting, songs and groups straight into the script. Group shots with a right click. New Demo night for a whole evening of performances. Hundreds of effects and products are built in.",
+  "pub_date": "2026-12-26T14:34:10.686Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa1dvREwyWXJZcTlmZ2lBRFA1TFJzWTlPd0o3R0F0ejlKYjV6Y0VGbVVtdFROdGxkNmRYZlZyb2x4bkhVWmh5Um1UYWk1cDlZdElRQ0EwZVRLd2FHcS9VbFQva05xL3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk1NjUwCWZpbGU6U3RhcmR1c3QgU3R1ZGlvXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApTbkxUaW1mRkpibVVmakxETktzN2d4dWVEL05LMit6ZU1ObFJNeFRpRk1LNmpDZHZWaVU0RHNyakRIMTR5a0JWd3U0S21iRmJHUThRQ1pmei9zc1RDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/VoxelxVector/stardust-studio-updates/main/Stardust-Studio-0.2.0-setup.exe"
+    }
+  }
+}
